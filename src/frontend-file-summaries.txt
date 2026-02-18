@@ -1,0 +1,10 @@
+{
+  "frontend/src/App.tsx": "Main application component that orchestrates authentication, profile setup, and renders the settings dashboard with header and footer.",
+  "frontend/src/components/SmartVolumeSettingsPanel.tsx": "Settings panel component displaying two toggles (Auto Volume, Sound Enhancement) and three volume sliders (Speaker, Headphone, Bluetooth) with auto-save functionality.",
+  "frontend/src/components/PlatformLimitationNotice.tsx": "Alert component explaining that web apps cannot control Android system audio and that this Internet Computer app cannot generate or distribute Android APK files, requiring a separate native build pipeline.",
+  "frontend/src/components/LoginButton.tsx": "Authentication button component handling Internet Identity login/logout with loading states.",
+  "frontend/src/components/ProfileSetupDialog.tsx": "Modal dialog prompting first-time users to enter their name for profile creation.",
+  "frontend/src/hooks/useUserProfile.ts": "React Query hooks for fetching and saving user profile data with actor-aware loading states to prevent modal flash.",
+  "frontend/src/hooks/useAudioSettings.ts": "React Query hooks for fetching and persisting audio settings (toggles and volume levels) to the backend.",
+  "frontend/src/index.css": "Global styles with OKLCH color system using neutral grays and green accent (avoiding blue/purple) for both light and dark modes."
+}

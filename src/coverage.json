@@ -1,0 +1,38 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-18T12:57:48.504Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 1,
+    "implemented": 1,
+    "items": [
+      {
+        "id": "REQ-6",
+        "summary": "Update the authenticated app UI to address the user request for a downloadable APK by adding an explicit note that this Internet Computer web app cannot produce or distribute an Android APK build artifact, and that generating an APK requires a separate native Android build pipeline (outside this project).",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/PlatformLimitationNotice.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/PlatformLimitationNotice.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "build-template/README.md",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/src/components/PlatformLimitationNotice.tsx",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

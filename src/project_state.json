@@ -1,0 +1,126 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "Build an Android app \"Smart Volume AI\" (Kotlin, minSdk 26, target latest) that detects media playback, auto-adjusts media volume based on output device, applies/clears audio enhancements, and runs continuously via a foreground service with a minimal MVVM/XML UI for toggles and per-device volume sliders.",
+  "architectural_notes": [
+    "Kotlin app with minSdk 26 (Android 8.0) and targetSdk = latest stable.",
+    "Architecture: simple MVVM.",
+    "UI: XML layouts (not Compose).",
+    "Use AudioManager for volume control and MediaSessionManager for playback detection.",
+    "Use LoudnessEnhancer / Equalizer / BassBoost for sound effects management.",
+    "Use a Foreground Service for continuous background operation; include notification channel/notification.",
+    "Persist per-output-device volume settings (speaker/wired/Bluetooth) and toggles; restore previous volume after playback stops."
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-implement-a-single-page-react-ui-for-smart-volume-ai-with-the-following-controls-and-english-labels-1-toggle-auto-volume-on-off-2-toggle-sound-enhancement-on-off-3-three-sliders-with-numeric-percent-readouts-and-range-0-100-speaker-volume-headphone-volume-bluetooth-volume",
+      "title": "Implement a single-page React UI for “Smart Volume AI” with the following controls and English labels: (1) Toggle: “Auto Volume” (ON/OFF), (2) Toggle: “Sound Enhancement” (ON/OFF), (3) Three sliders with numeric percent readouts and range 0–100: “Speaker volume”, “Headphone volume”, “Bluetooth volume”.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-persist-user-settings-autovolumeenabled-soundenhancementenabled-speakervolumepercent-headphonevolumepercent-bluetoothvolumepercent-in-the-motoko-backend-canister-keyed-per-authenticated-user-internet-identity-provide-backend-methods-to-read-and-update-the-settings",
+      "title": "Persist user settings (autoVolumeEnabled, soundEnhancementEnabled, speakerVolumePercent, headphoneVolumePercent, bluetoothVolumePercent) in the Motoko backend canister, keyed per authenticated user (Internet Identity). Provide backend methods to read and update the settings.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-initialize-default-settings-to-match-the-user-s-requested-percentages-when-a-user-has-no-saved-settings-yet-speaker-60-headphones-50-bluetooth-70-auto-volume-on-by-default-sound-enhancement-on-by-default",
+      "title": "Initialize default settings to match the user’s requested percentages when a user has no saved settings yet: speaker=60, headphones=50, bluetooth=70; Auto Volume ON by default; Sound Enhancement ON by default.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-an-explicit-platform-limitation-section-in-the-ui-english-text-explaining-that-browser-based-internet-computer-apps-cannot-control-android-device-volume-detect-media-playback-or-apply-system-audio-effects-audiomanager-mediasession-loudnessenhancer-bassboost-and-that-this-app-currently-functions-as-a-settings-dashboard-for-the-intended-android-behavior",
+      "title": "Add an explicit “Platform limitation” section in the UI (English text) explaining that browser-based Internet Computer apps cannot control Android device volume, detect media playback, or apply system audio effects (AudioManager/MediaSession/LoudnessEnhancer/BassBoost) and that this app currently functions as a settings dashboard for the intended Android behavior.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-coherent-minimal-visual-theme-avoid-blue-purple-clean-light-background-neutral-grays-a-single-accent-color-e-g-green-clear-typography-and-consistent-spacing-use-existing-shadcn-components-via-composition-do-not-edit-immutable-ui-component-sources",
+      "title": "Apply a coherent minimal visual theme (avoid blue/purple): clean light background, neutral grays, a single accent color (e.g., green), clear typography, and consistent spacing; use existing shadcn components via composition (do not edit immutable UI component sources).",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-authenticated-app-ui-to-address-the-user-request-for-a-downloadable-apk-by-adding-an-explicit-note-that-this-internet-computer-web-app-cannot-produce-or-distribute-an-android-apk-build-artifact-and-that-generating-an-apk-requires-a-separate-native-android-build-pipeline-outside-this-project",
+      "title": "Update the authenticated app UI to address the user request for a downloadable APK by adding an explicit note that this Internet Computer web app cannot produce or distribute an Android APK build artifact, and that generating an APK requires a separate native Android build pipeline (outside this project).",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create Android Studio project for Smart Volume AI (Kotlin, minSdk 26, target latest) using simple MVVM and XML layouts; project builds without errors.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Detect media playback start/stop using MediaSessionManager (or equivalent playback monitoring) to trigger automation.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Automatically set media volume based on output device: speaker 60%, wired headphones 50%, Bluetooth 70%.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "On playback start, apply LoudnessEnhancer and optionally BassBoost/Equalizer; on stop, disable enhancements and restore previous volume.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Run continuously via a foreground service to avoid being stopped by the system.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Main UI screen: toggles for Auto Volume and Sound Enhancement plus sliders for speaker/headphone/Bluetooth volumes; minimal clean design.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Add required permissions and configuration: MODIFY_AUDIO_SETTINGS, FOREGROUND_SERVICE, POST_NOTIFICATIONS (as required) and service notification/channel.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Provide complete deliverables: full project structure, all source/Gradle/manifest/layout files, and build instructions; optionally provide a downloadable APK.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Produce a downloadable APK build artifact for Smart Volume AI (in addition to source/project files).",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Smart Volume AI",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

@@ -1,0 +1,23 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Handle request for downloadable APK (clarify limitation in UI)",
+  "requirements": [
+    {
+      "id": "REQ-6",
+      "summary": "Add clear authenticated-mode copy near the existing platform limitation notice explaining that this Internet Computer web app cannot generate or distribute an Android APK, and that APK creation requires a separate native Android build pipeline.",
+      "acceptanceCriteria": [
+        "When signed in, the app includes clear English text that an APK cannot be generated/downloaded from this Internet Computer web app.",
+        "The copy is placed near the existing platform limitation messaging (e.g., in PlatformLimitationNotice or immediately below it) and is readable on mobile and desktop.",
+        "No broken or misleading 'Download APK' link/button is shown (if a button is added, it must be clearly disabled and labeled as unavailable)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/PlatformLimitationNotice.tsx",
+          "operation": "modify",
+          "description": "Extend the existing limitation messaging to explicitly state that the Internet Computer web app cannot produce or distribute an Android APK, and that generating an APK requires a separate native Android build pipeline outside this project. Keep the copy within/adjacent to the existing shadcn Alert content for readability on mobile/desktop. Use the existing shadcn-ui Alert structure already in this component; verify the component's usage instructions before implementing. Ensure no actionable or misleading 'Download APK' link/button is introduced."
+        }
+      ]
+    }
+  ]
+}

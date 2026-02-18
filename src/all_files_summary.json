@@ -1,0 +1,21 @@
+{
+  "backend/main.mo": "Motoko canister implementing user profiles and audio settings with access‑controlled CRUD operations and defaults.",
+  "feature_evidence.json": "Feature evidence report linking the APK‑limitation UI notice to its source file and related components.",
+  "frontend-file-summaries.txt": "Reference list summarizing major frontend files and their roles.",
+  "frontend/index.css": "Tailwind base stylesheet defining OKLCH color variables for light and dark themes.",
+  "frontend/index.html": "Minimal HTML shell mounting the React app and loading main.tsx.",
+  "frontend/src/App.tsx": "Main app component handling authentication, profile bootstrap, and rendering settings and notices.",
+  "frontend/src/components/LoginButton.tsx": "Button managing Internet Identity login/logout with loading states and query cache clearing.",
+  "frontend/src/components/PlatformLimitationNotice.tsx": "Alert explaining browser audio limitations and stating the app cannot generate Android APKs.",
+  "frontend/src/components/ProfileSetupDialog.tsx": "Modal prompting authenticated users to enter their name and save a profile.",
+  "frontend/src/components/SmartVolumeSettingsPanel.tsx": "Audio settings UI with toggles, sliders, backend sync, and auto‑save.",
+  "frontend/src/hooks/useActor.ts": "Hook creating an authenticated or anonymous actor and invalidating queries when identity changes.",
+  "frontend/src/hooks/useAudioSettings.ts": "Provides React Query hooks to fetch and save caller audio settings via the actor, with automatic cache invalidation.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Implements an Internet Identity React context/provider with login, logout, identity loading, and status handling using Dfinity AuthClient.",
+  "frontend/src/hooks/useUserProfile.ts": "Defines React Query hooks to load and update the caller’s user profile, handling actor availability and cache updates.",
+  "frontend/src/index.css": "Defines Tailwind base styles and custom OKLCH theme variables for light and dark modes.",
+  "frontend/src/main.tsx": "Bootstraps the React app with QueryClientProvider and InternetIdentityProvider and loads global styles.",
+  "frontend/src/utils/urlParams.ts": "Utility helpers for reading, persisting, and clearing URL parameters using query strings, hash routing, and sessionStorage.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending theme colors, animations, and plugins using OKLCH variables and custom utilities.",
+  "project_state.json": "Describes the project’s state and requirements for an Android app plus a React settings UI with persisted user preferences."
+}

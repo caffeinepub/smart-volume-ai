@@ -1,0 +1,38 @@
+{
+  "kind": "build_request",
+  "title": "Handle request for downloadable APK (clarify limitation in UI)",
+  "projectName": "Smart Volume AI",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-6",
+      "text": "Update the authenticated app UI to address the user request for a downloadable APK by adding an explicit note that this Internet Computer web app cannot produce or distribute an Android APK build artifact, and that generating an APK requires a separate native Android build pipeline (outside this project).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-3"
+        ],
+        "quotes": [
+          "Please also make a downloadable apk file"
+        ]
+      },
+      "acceptanceCriteria": [
+        "When signed in, the app includes clear English text that an APK cannot be generated/downloaded from this Internet Computer web app.",
+        "The copy is placed near the existing platform limitation messaging (e.g., in PlatformLimitationNotice or immediately below it) and is readable on mobile and desktop.",
+        "No broken or misleading 'Download APK' link/button is shown (if a button is added, it must be clearly disabled and labeled as unavailable)."
+      ]
+    }
+  ],
+  "constraints": [
+    "This project’s supported stack is Motoko (single-actor canister) + React/TypeScript frontend on the Internet Computer; it cannot generate native Android (Kotlin/Gradle) builds or APK artifacts.",
+    "Do not edit any files under frontend/src/components/ui or other frontend.immutablePaths; only compose existing shadcn components."
+  ],
+  "nonGoals": [
+    "Creating an Android Studio/Kotlin project.",
+    "Producing, hosting, or attaching a real downloadable Android APK artifact from this codebase."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

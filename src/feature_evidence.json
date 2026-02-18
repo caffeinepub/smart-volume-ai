@@ -1,0 +1,24 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-update-the-authenticated-app-ui-to-address-the-user-request-for-a-downloadable-apk-by-adding-an-explicit-note-that-this-internet-computer-web-app-cannot-produce-or-distribute-an-android-apk-build-artifact-and-that-generating-an-apk-requires-a-separate-native-android-build-pipeline-outside-this-project",
+      "featureTitle": "Update the authenticated app UI to address the user request for a downloadable APK by adding an explicit note that this Internet Computer web app cannot produce or distribute an Android APK build artifact, and that generating an APK requires a separate native Android build pipeline (outside this project).",
+      "files": [
+        "frontend/src/components/PlatformLimitationNotice.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

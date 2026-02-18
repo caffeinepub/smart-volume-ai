@@ -1,0 +1,23 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-18T12:57:48.501Z",
+  "summary": "REQ-6 appears implemented by adding explicit UI copy in PlatformLimitationNotice stating the IC web app cannot generate/distribute an Android APK and that an APK requires a separate native Android build pipeline. No APK download link/button is introduced in the shown diff. However, there are additional unrequested metadata/documentation changes (frontend-file-summaries.txt and project_state.json).",
+  "missing_requirements": [],
+  "hallucinated_features": [
+    {
+      "description": "Updated repository metadata/documentation files (frontend-file-summaries.txt and project_state.json) unrelated to REQ-6 UI copy change.",
+      "reason": "BuildRequest only asked for an authenticated UI text update near platform limitation messaging; it did not request changes to project metadata/summary files.",
+      "evidence": [
+        "frontend-file-summaries.txt",
+        "project_state.json (truncated)"
+      ]
+    }
+  ],
+  "confidence": 0.74,
+  "changed_files": [
+    "frontend-file-summaries.txt",
+    "frontend/src/components/PlatformLimitationNotice.tsx",
+    "project_state.json"
+  ]
+}
